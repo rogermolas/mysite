@@ -276,6 +276,39 @@ main {
 
 
 /* =========================================================
+   TECHNICAL SKILLS
+   ========================================================= */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.skill-group {
+  min-width: 0;
+  padding: 18px 20px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-small);
+}
+
+.skill-group h3 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.skill-group p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+
+/* =========================================================
    TEXT
    ========================================================= */
 
@@ -587,6 +620,14 @@ li {
     margin-bottom: 22px;
   }
 
+  .skills-grid {
+    gap: 12px;
+  }
+
+  .skill-group {
+    padding: 16px;
+  }
+
   .app-grid {
     grid-template-columns:
       repeat(3, minmax(0, 1fr));
@@ -649,6 +690,23 @@ li {
 
   .card h3 {
     font-size: 17px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .skill-group {
+    padding: 15px 16px;
+  }
+
+  .skill-group h3 {
+    font-size: 14px;
+  }
+
+  .skill-group p {
+    font-size: 14px;
   }
 
   .app-grid {
