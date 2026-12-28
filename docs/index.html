@@ -1,895 +1,644 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="theme-color" content="#111827">
-    <meta name="author" content="Roger Molas">
-
-    <!-- SEO -->
-    <title>Roger Molas | Senior iOS & Full-Stack Developer</title>
-
-    <meta name="description"
-        content="Roger Molas is a Senior iOS Developer with 14 years of experience building native iOS applications with Swift, SwiftUI, and UIKit, with additional full-stack development experience.">
-
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://www.rogermolas.com/">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Roger Molas | Senior iOS & Full-Stack Developer">
-    <meta property="og:description"
-        content="Senior iOS Developer with 14 years of experience in Swift, SwiftUI, and UIKit, also building web applications, SaaS platforms, and backend services.">
-    <meta property="og:type" content="profile">
-    <meta property="og:url" content="https://www.rogermolas.com/">
-    <meta property="og:site_name" content="Roger Molas">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:image" content="https://www.rogermolas.com/static/img/social-banner.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:alt" content="Roger Molas - Senior iOS and Full-Stack Developer">
-
-    <!-- Twitter / X -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Roger Molas | Senior iOS & Full-Stack Developer">
-    <meta name="twitter:description"
-        content="Senior iOS Developer with 14 years of experience in Swift, SwiftUI, and UIKit, with full-stack experience building SaaS and web applications.">
-    <meta name="twitter:image" content="https://www.rogermolas.com/static/img/social-banner.png">
-    <meta name="twitter:image:alt" content="Roger Molas - Senior iOS and Full-Stack Developer">
-    <meta name="twitter:creator" content="@roger_molas">
-    <meta name="twitter:site" content="@roger_molas">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/static/img/favicon.png">
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="./static/css/style-index.css">
-
-    <!-- Font Awesome -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "ProfilePage",
-                "@id": "https://www.rogermolas.com/#profile",
-                "url": "https://www.rogermolas.com/",
-                "name": "Roger Molas | Senior iOS & Full-Stack Developer",
-                "description": "Professional portfolio of Roger Molas, a Senior iOS Developer with 14 years of experience and full-stack development capabilities.",
-                "mainEntity": {
-                    "@id": "https://www.rogermolas.com/#roger-molas"
-                }
-            },
-            {
-                "@type": "Person",
-                "@id": "https://www.rogermolas.com/#roger-molas",
-                "name": "Roger Molas",
-                "url": "https://www.rogermolas.com/",
-                "image": "https://www.rogermolas.com/static/img/profile.jpg",
-                "jobTitle": "Senior iOS Developer",
-                "description": "Senior iOS Developer with 14 years of experience building native iOS applications using Swift, SwiftUI, and UIKit, with additional full-stack development experience.",
-                "sameAs": [
-                    "https://github.com/rogermolas",
-                    "https://www.linkedin.com/in/rogermolas/",
-                    "https://wellfound.com/u/roger-molas",
-                    "https://twitter.com/roger_molas"
-                ],
-                "knowsAbout": [
-                    "iOS Development",
-                    "Mobile App Development",
-                    "Swift",
-                    "SwiftUI",
-                    "UIKit",
-                    "React Native",
-                    "Ionic React",
-                    "TypeScript",
-                    "Apple Intelligence",
-                    "Foundation Models",
-                    "BLE",
-                    "Bluetooth Low Energy",
-                    "Real-Time Applications",
-                    "Location-Based Applications",
-                    "Live Streaming",
-                    "Supabase",
-                    "Firebase",
-                    "Python",
-                    "Flask",
-                    "SQLAlchemy",
-                    "PostgreSQL",
-                    "REST APIs",
-                    "Full-Stack Development",
-                    "SaaS Development",
-                    "MVP Development",
-                    "Product Development"
-                ]
-            },
-            {
-                "@type": "WebSite",
-                "@id": "https://www.rogermolas.com/#website",
-                "url": "https://www.rogermolas.com/",
-                "name": "Roger Molas",
-                "publisher": {
-                    "@id": "https://www.rogermolas.com/#roger-molas"
-                },
-                "inLanguage": "en"
-            }
-        ]
-    }
-    </script>
-
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-115039510-1"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-        gtag('config', 'UA-115039510-1');
-    </script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description"
+    content="Roger Molas — Senior iOS and Full-Stack Developer. Building thoughtful mobile apps, web products, and SaaS platforms.">
+  <title>Roger Molas — Senior iOS & Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/style.css">
 </head>
 
 <body>
-
-    <!-- HERO -->
-<!-- HERO -->
-<header class="hero">
-
-    <img
-        src="static/img/profile.png"
-        alt="Roger Molas, Senior iOS Developer and Full-Stack Developer"
-        class="img-circle"
-        width="160"
-        height="160"
-        loading="eager"
-        decoding="async"
-    >
-
-    <p class="eyebrow">
-        Senior iOS Developer · Full-Stack Developer
-    </p>
-
-    <h1>
-        Roger Molas
-    </h1>
-
-    <p class="hero-description">
-        14 years building native iOS applications with Swift, SwiftUI, and UIKit.
-    </p>
-
-    <p class="hero-description">
-        I also build full-stack web applications, SaaS platforms, and backend services.
-    </p>
-
-    <!-- SOCIAL -->
-    <nav class="social" aria-label="Social links">
-        <ul>
-
-            <li>
-                <a
-                    href="https://github.com/rogermolas"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Roger Molas on GitHub"
-                >
-                    <i class="fa fa-github-alt" aria-hidden="true"></i>
-                </a>
-            </li>
-
-            <li>
-                <a
-                    href="https://wellfound.com/u/roger-molas"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Roger Molas on Wellfound"
-                >
-                    <i class="fa fa-angellist" aria-hidden="true"></i>
-                </a>
-            </li>
-
-            <li>
-                <a
-                    href="https://twitter.com/roger_molas"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Roger Molas on X"
-                >
-                    <i class="fa fa-twitter" aria-hidden="true"></i>
-                </a>
-            </li>
-
-            <li>
-                <a
-                    href="https://www.linkedin.com/in/rogermolas/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Roger Molas on LinkedIn"
-                >
-                    <i class="fa fa-linkedin" aria-hidden="true"></i>
-                </a>
-            </li>
-
-            <li>
-                <a
-                    href="mailto:mail.rogermolas@gmail.com"
-                    aria-label="Email Roger Molas"
-                >
-                    <i class="fa fa-envelope" aria-hidden="true"></i>
-                </a>
-            </li>
-
-        </ul>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Roger Molas home"><span class="brand-mark">R</span><span>roger<span
+          class="brand-muted">molas</span><i>.</i></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a>
     </nav>
+    <a class="header-cta" href="mailto:mail.rogermolas@gmail.com">Let's talk <span aria-hidden="true">↗</span></a>
+  </header>
 
-</header>
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Available for freelance & contract work</p>
+        <h1>Building digital products<br><span>that move ideas forward.</span></h1>
+        <p class="hero-lead">I'm Roger Molas, a Senior iOS and Full-Stack Developer with 14 years of experience turning
+          product ideas into reliable, polished software.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a
+            class="text-link" href="mailto:mail.rogermolas@gmail.com">Get in touch <span>↗</span></a></div>
+        <div class="hero-proof">
+          <div><strong>14<span>+</span></strong><small>Years building<br>software</small></div>
+          <div><strong>iOS <span>·</span> Web</strong><small>Product engineering<br>across platforms</small></div>
+          <div><strong>End-to-end</strong><small>From idea to<br>production</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="profile-frame"><img src="static/img/profile.png" alt="Portrait of Roger Molas"
+            onerror="this.style.display='none'">
+          <div class="profile-fallback">RM</div>
+        </div>
+        <div class="floating-card card-code"><span class="mini-icon">⌘</span>
+          <div><strong>Product-minded</strong><small>Engineering & delivery</small></div>
+        </div>
+        <div class="floating-card card-stack"><span class="stack-symbol">{ }</span>
+          <div><strong>Mobile + Full-Stack</strong><small>One partner, complete builds</small></div>
+        </div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+    </section>
 
 
 
+<section class="work-section section-wrap" id="work">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Selected work</p>
+      <h2>Projects I've helped bring to life<span>.</span></h2>
+      <p class="section-intro">
+        A collection of independent products, client applications, and web platforms.
+      </p>
+    </div>
+    <span class="work-count" id="project-count">19 projects</span>
+  </div>
 
-    <main>
+  <!-- PROJECT FILTERS -->
+  <div class="filter-panel">
+    <div class="filter-top">
+      <div class="filter-label">Explore projects</div>
 
-        <!-- ABOUT -->
-        <section class="card" id="about">
+      <label class="search-box">
+        <span>⌕</span>
+        <input
+          id="project-search"
+          type="search"
+          placeholder="Search projects..."
+          aria-label="Search projects"
+        >
+      </label>
+    </div>
 
-            <h2>About Me</h2>
+    <div class="filter-row">
+      <span class="filter-caption">Category</span>
+      <div class="filter-options" id="category-filters">
+        <button class="filter-chip active" data-filter="category" data-value="all">All work</button>
+        <button class="filter-chip" data-filter="category" data-value="mobile">Mobile apps</button>
+        <button class="filter-chip" data-filter="category" data-value="web">Web & SaaS</button>
+      </div>
+    </div>
 
-            <p>
-                I'm a <strong>Senior iOS Developer with 14 years of experience</strong>
-                building and delivering native iOS applications using
-                <strong>Swift, SwiftUI, and UIKit</strong>.
-            </p>
+    <div class="filter-row">
+      <span class="filter-caption">Platform</span>
+      <div class="filter-options" id="platform-filters">
+        <button class="filter-chip active" data-filter="platform" data-value="all">All platforms</button>
+        <button class="filter-chip" data-filter="platform" data-value="ios">iOS</button>
+        <button class="filter-chip" data-filter="platform" data-value="web">Web</button>
+      </div>
+    </div>
+  </div>
 
-            <p>
-                My primary focus is native iOS development, covering application
-                architecture, UI implementation, performance optimization,
-                product maintenance, and feature development.
-            </p>
+  <!-- PROJECT GRID -->
+  <div class="project-grid" id="project-grid">
 
-            <p>
-                Alongside native iOS development, I also work as a
-                <strong>Full-Stack Developer</strong>, building modern web
-                applications, SaaS platforms, and administrative dashboards.
-                My backend experience includes BaaS platforms such as Supabase
-                and Firebase, as well as custom APIs built with Python and Flask.
-            </p>
+    <!-- PERSONAL PRODUCTS -->
 
-            <p>
-                I bring a product engineering mindset, combining deep native iOS
-                expertise with full-stack development experience to build,
-                maintain, and deliver reliable software products.
-            </p>
+    <a class="project-card" href="https://www.rogermolas.com/daycue/index.html" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="daycue personal product mobile app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/daycue.png" alt="DayCue app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>DayCue</h3>
+          <p>Personal mobile product</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <h3>What I Can Help With</h3>
+    <a class="project-card" href="https://www.rogermolas.com/qrnest/index.html" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="qrnest personal product mobile app qr">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/qrnest.png" alt="QRNest app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>QRNest</h3>
+          <p>Personal mobile product</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <ul>
-                <li>📱 Native iOS development with Swift, SwiftUI, and UIKit</li>
-                <li>🚀 Startup MVP development and product prototyping</li>
-                <li>🔄 Cross-platform apps with React Native and Ionic</li>
-                <li>🌐 Web applications, SaaS platforms, and admin dashboards</li>
-                <li>☁️ Backend development and cloud integrations</li>
-                <li>🧩 Application architecture and existing codebase improvements</li>
-                <li>📍 Real-time, location-based, and Bluetooth Low Energy applications</li>
-                <li>🤝 Technical consulting and product engineering</li>
-            </ul>
+    <a class="project-card" href="https://www.rogermolas.com/budnest/index.html" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="budnest personal product mobile app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/budnest.png" alt="BudNest app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>BudNest</h3>
+          <p>Personal mobile product</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-        </section>
+    <a class="project-card" href="https://www.rogermolas.com/bcnest/index.html" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="bcnest personal product mobile app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/bcnest.jpeg" alt="BCNest app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>BCNest</h3>
+          <p>Personal mobile product</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-        <!-- PROFESSIONAL EXPERIENCE -->
-        <section class="card" id="experience">
+    <a class="project-card" href="https://itunes.apple.com/ph/app/takbo/id1348697598" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="takbo running app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/takbo.png" alt="Takbo app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Takbo</h3>
+          <p>Running application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <h2>Professional Experience</h2>
+    <a class="project-card" href="https://apps.apple.com/us/app/trainari/id1390360081" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="trainari fitness application">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/trainari.png" alt="Trainari app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Trainari</h3>
+          <p>Fitness application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <p>
-                I've worked as a <strong>Principal iOS Developer for US-based
-                SaaS companies</strong> in the telecommunications and
-                micromobility industries.
-            </p>
+    <a class="project-card" href="https://apps.apple.com/ph/app/isnap-puzzle/id1528594035" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="isnap puzzle mobile game">
+      <div class="project-media project-app-icon">
+        <img src="static/img/myapps/isnap.png" alt="iSnap Puzzle app icon" loading="lazy">
+        <span class="project-type personal">Personal product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>iSnap Puzzle</h3>
+          <p>Puzzle application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <p>
-                My experience includes building and maintaining production
-                applications, leading iOS product development, delivering
-                feature enhancements, improving existing products, and
-                collaborating with international teams across the
-                <strong>United States and Australia</strong>.
-            </p>
+    <!-- CLIENT MOBILE APPLICATIONS -->
 
-        </section>
+    <a class="project-card" href="https://apps.apple.com/us/app/nrby/id6508168473" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="nrby plus client telecommunications">
+      <div class="project-media project-app-icon">
+        <img src="static/img/nrby+.png" alt="Nrby+ app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Nrby+</h3>
+          <p>Telecommunications application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-        <!-- TECHNICAL SKILLS -->
-        <section class="card" id="technical-skills">
+    <a class="project-card" href="https://apps.apple.com/us/app/nrby/id1062328311" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="nrby client telecommunications">
+      <div class="project-media project-app-icon">
+        <img src="static/img/nrby.png" alt="Nrby app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Nrby</h3>
+          <p>Telecommunications application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <h2>Technical Skills</h2>
+    <a class="project-card" href="https://apps.apple.com/us/app/id1518815791" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="carbid 360 client app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/carbid360.png" alt="CarBid 360 app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>CarBid 360</h3>
+          <p>Client mobile application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <p class="section-subtitle">
-                A mix of native mobile, cross-platform, web, and backend
-                technologies I use to build and deliver software products.
-            </p>
+    <a class="project-card" href="https://apps.apple.com/us/app/designa-studio/id1495137130" target="_blank" rel="noopener"
+      data-category="mobile" data-platform="ios" data-search="designa studio client app">
+      <div class="project-media project-app-icon">
+        <img src="static/img/designa.png" alt="Designa Studio app icon" loading="lazy">
+        <span class="project-type freelance">Freelance</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Designa Studio</h3>
+          <p>Client mobile application</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-            <div class="skills-grid">
+    <a class="project-card" href="#" data-category="mobile" data-platform="ios" data-search="lattis client mobile">
+      <div class="project-media project-app-icon">
+        <img src="static/img/lattis/lattis.png" alt="Lattis app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Lattis</h3>
+          <p>Client mobile project</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Native iOS</h3>
-                    <p>Swift, SwiftUI, UIKit, MVP, MVVM</p>
-                </div>
+    <a class="project-card" href="#" data-category="mobile" data-platform="ios" data-search="velotransit client mobile">
+      <div class="project-media project-app-icon">
+        <img src="static/img/lattis/velo_transit.png" alt="VeloTransit app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>VeloTransit</h3>
+          <p>Client mobile project</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Cross-Platform &amp; Hybrid</h3>
-                    <p>React Native, React, Ionic</p>
-                </div>
+    <a class="project-card" href="#" data-category="mobile" data-platform="ios" data-search="yeti client mobile">
+      <div class="project-media project-app-icon">
+        <img src="static/img/lattis/yeti.png" alt="Yeti app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Yeti</h3>
+          <p>Client mobile project</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Web Development</h3>
-                    <p>React, Ionic, TypeScript, HTML5, CSS3, Tailwind CSS, Bootstrap</p>
-                </div>
+    <a class="project-card" href="#" data-category="mobile" data-platform="ios" data-search="robyn client mobile">
+      <div class="project-media project-app-icon">
+        <img src="static/img/lattis/robyn.png" alt="Robyn app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Robyn</h3>
+          <p>Client mobile project</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Backend &amp; APIs</h3>
-                    <p>Supabase (BaaS), Firebase (BaaS), Python, Flask, SQLAlchemy, REST APIs</p>
-                </div>
+    <a class="project-card" href="#" data-category="mobile" data-platform="ios" data-search="lockem client mobile">
+      <div class="project-media project-app-icon">
+        <img src="static/img/lattis/lockem.jpeg" alt="Lockem app icon" loading="lazy">
+        <span class="project-type contractor">Contractor</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Lockem</h3>
+          <p>Client mobile project</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Mobile</span><span>iOS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Database &amp; Authentication</h3>
-                    <p>PostgreSQL, SQL, Database Design, Supabase Auth, Firebase Authentication</p>
-                </div>
+    <!-- WEB PLATFORMS -->
 
-                <div class="skill-group">
-                    <h3>Deployment &amp; Hosting</h3>
-                    <p>Vercel, Render, DigitalOcean, Heroku</p>
-                </div>
+    <a class="project-card" href="https://www.gstandings.com" target="_blank" rel="noopener"
+      data-category="web" data-platform="web" data-search="gstandings sports standings live scoring platform">
+      <div class="project-media project-placeholder">
+        <div class="project-icon">
+          <span class="placeholder-symbol">G<span>.</span></span>
+        </div>
+        <span class="project-type">Web platform</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>gStandings</h3>
+          <p>Sports standings & live scoring</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Web</span><span>Platform</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Media &amp; File Storage</h3>
-                    <p>Cloudinary, Amazon S3, Supabase Storage</p>
-                </div>
+    <a class="project-card" href="https://www.boracayislandjobs.com" target="_blank" rel="noopener"
+      data-category="web" data-platform="web" data-search="boracay jobs local job platform">
+      <div class="project-media project-placeholder">
+        <div class="project-icon">
+          <span class="placeholder-symbol">BJ<span>.</span></span>
+        </div>
+        <span class="project-type">Web platform</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>Boracay Jobs</h3>
+          <p>Local job platform</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Web</span><span>Platform</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Version Control</h3>
-                    <p>Git, GitHub, Bitbucket</p>
-                </div>
+    <a class="project-card" href="https://eazipage.com/" target="_blank" rel="noopener"
+      data-category="web" data-platform="web" data-search="eazipage no code website online store saas">
+      <div class="project-media project-placeholder">
+        <div class="project-icon">
+          <span class="placeholder-symbol">E<span>.</span></span>
+        </div>
+        <span class="project-type">SaaS product</span>
+      </div>
+      <div class="project-info">
+        <div>
+          <h3>EaziPage</h3>
+          <p>No-code websites & online stores</p>
+        </div>
+        <span class="project-arrow">↗</span>
+      </div>
+      <div class="project-tags">
+        <span>Web</span><span>SaaS</span>
+      </div>
+    </a>
 
-                <div class="skill-group">
-                    <h3>Project Management</h3>
-                    <p>Jira, Trello</p>
-                </div>
+  </div>
 
+  <!-- EMPTY STATE -->
+  <p class="empty-state" id="empty-state" hidden>
+    No projects match those filters. Try another search or filter.
+  </p>
+
+  <p class="filter-note">
+    Project platform labels are initial groupings. We can refine the exact technology tags once we confirm each project's stack.
+  </p>
+</section>
+
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-main">
+        <p class="eyebrow">A little about me</p>
+        <h2>Experienced in the details.<br><span>Focused on the bigger picture.</span></h2>
+      </div>
+      <div class="about-copy">
+        <p>I'm a Senior iOS Developer with 14 years of experience building and delivering native applications with
+          Swift, SwiftUI, and UIKit. My work spans application architecture, interface development, performance,
+          maintenance, and product evolution.</p>
+        <p>Alongside mobile development, I build web applications, SaaS products, and administrative tools. I work with
+          backend platforms such as Supabase and Firebase, as well as custom APIs using Python and Flask.</p>
+        <p>I bring a product engineering mindset: understand the problem, build the smallest useful solution, ship it,
+          and improve it with real feedback.</p><a class="text-link" href="https://www.linkedin.com/in/rogermolas/"
+          target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      </div>
+    </section>
+
+      <section class="expertise-section section-wrap" id="expertise">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">What I work with</p>
+            <h2>Tools for building<br>real-world products<span>.</span></h2>
+          </div>
+          <p class="section-intro expertise-intro">
+            A practical mix of native mobile, cross-platform, full-stack,
+            backend, and infrastructure technologies.
+          </p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="expertise-card">
+            <span class="expertise-number">01</span>
+            <h3>Native iOS</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-ios">Swift</span>
+              <span class="tech-badge tech-ios">SwiftUI</span>
+              <span class="tech-badge tech-ios">UIKit</span>
+              <span class="tech-badge tech-neutral">MVP</span>
+              <span class="tech-badge tech-neutral">MVVM</span>
             </div>
+          </article>
 
-        </section>
-
-
-        <!-- MY APPS -->
-        <section class="card" id="apps">
-
-            <h2>Products I've Built</h2>
-
-            <p class="section-subtitle">
-                A few of my own mobile projects, experiments, and independent apps.
-            </p>
-
-            <div class="app-grid">
-
-                <a
-                    href="https://www.rogermolas.com/daycue/index.html"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/daycue.png"
-                        alt="DayCue iOS app built with SwiftUI and Apple Intelligence"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>DayCue</span>
-                </a>
-
-                <a
-                    href="https://www.rogermolas.com/qrnest/index.html"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/qrnest.png"
-                        alt="QRNest mobile application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>QRNest</span>
-                </a>
-
-                <a
-                    href="https://www.rogermolas.com/budnest/index.html"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/budnest.png"
-                        alt="BudNest mobile application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>BudNest</span>
-                </a>
-
-                <a
-                    href="https://www.rogermolas.com/bcnest/index.html"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/bcnest.jpeg"
-                        alt="BCNest mobile application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>BCNest</span>
-                </a>
-
-                <a
-                    href="https://itunes.apple.com/ph/app/takbo/id1348697598"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/takbo.png"
-                        alt="Takbo running application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>Takbo</span>
-                </a>
-
-                <a
-                    href="https://apps.apple.com/us/app/trainari/id1390360081"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/trainari.png"
-                        alt="Trainari fitness application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>Trainari</span>
-                </a>
-
-                <a
-                    href="https://apps.apple.com/ph/app/isnap-puzzle/id1528594035"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/myapps/isnap.png"
-                        alt="iSnap Puzzle iOS application"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <span>iSnap</span>
-                </a>
-
+          <article class="expertise-card">
+            <span class="expertise-number">02</span>
+            <h3>Mobile Cross-platform</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-react">React Native</span>
+              <span class="tech-badge tech-ionic">Ionic</span>
+              <span class="tech-badge tech-ionic">Capacitor</span>
             </div>
+          </article>
 
-        </section>
-
-
-        <!-- CLIENT WORK -->
-        <section class="card" id="client-work">
-
-            <h2>Selected Client Work</h2>
-
-            <p class="section-subtitle">
-                Mobile applications I've helped build for startups, product teams,
-                businesses, and technology companies.
-            </p>
-
-            <div class="app-grid">
-
-                <a
-                    href="https://apps.apple.com/us/app/nrby/id6508168473"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/nrby+.png"
-                        alt="Nrby+ mobile application"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Nrby+</p>
-                </a>
-
-                <a
-                    href="https://apps.apple.com/us/app/nrby/id1062328311"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/nrby.png"
-                        alt="Nrby mobile application"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Nrby</p>
-                </a>
-
-                <a
-                    href="https://apps.apple.com/us/app/id1518815791"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/carbid360.png"
-                        alt="CarBid 360 mobile application"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>CarBid 360</p>
-                </a>
-
-                <a
-                    href="https://apps.apple.com/us/app/designa-studio/id1495137130"
-                    class="app-card"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <img
-                        src="static/img/designa.png"
-                        alt="Designa Studio mobile application"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Designa Studio</p>
-                </a>
-
-                <a href="#" class="app-card">
-                    <img
-                        src="static/img/lattis/lattis.png"
-                        alt="Lattis mobile project"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Lattis</p>
-                </a>
-
-                <a href="#" class="app-card">
-                    <img
-                        src="static/img/lattis/velo_transit.png"
-                        alt="VeloTransit mobile project"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>VeloTransit</p>
-                </a>
-
-                <a href="#" class="app-card">
-                    <img
-                        src="static/img/lattis/yeti.png"
-                        alt="Yeti mobile project"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Yeti</p>
-                </a>
-
-                <a href="#" class="app-card">
-                    <img
-                        src="static/img/lattis/robyn.png"
-                        alt="Robyn mobile project"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Robyn</p>
-                </a>
-
-                <a href="#" class="app-card">
-                    <img
-                        src="static/img/lattis/lockem.jpeg"
-                        alt="Lockem mobile project"
-                        class="img-rounded img-responsive"
-                        loading="lazy"
-                        decoding="async"
-                    >
-                    <p>Lockem</p>
-                </a>
-
+          <article class="expertise-card">
+            <span class="expertise-number">03</span>
+            <h3>Full-Stack Development</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-react">React</span>
+              <span class="tech-badge tech-web">Next.js</span>
+              <span class="tech-badge tech-web">TypeScript</span>
+              <span class="tech-badge tech-web">Tailwind CSS</span>
+              <span class="tech-badge tech-backend">Supabase</span>
+              <span class="tech-badge tech-backend">Python</span>
+              <span class="tech-badge tech-backend">Flask</span>
+              <span class="tech-badge tech-backend">Edge Functions</span>
             </div>
+          </article>
 
-        </section>
-
-
-        <!-- HOW I WORK -->
-        <section class="card" id="how-i-work">
-
-            <h2>How I Work</h2>
-
-            <p>
-                I prefer a straightforward contractor relationship: understand
-                the problem, build the smallest useful version, ship it, then
-                improve it based on real feedback.
-            </p>
-
-            <ul>
-                <li>
-                    <strong>Start with the product.</strong>
-                    We define what actually needs to be built before adding unnecessary complexity.
-                </li>
-
-                <li>
-                    <strong>Build lean.</strong>
-                    For MVPs and startups, I focus on getting a useful product
-                    into users' hands quickly.
-                </li>
-
-                <li>
-                    <strong>Keep it maintainable.</strong>
-                    The goal isn't just to launch — it is to leave you with a
-                    codebase that can continue to evolve.
-                </li>
-
-                <li>
-                    <strong>Work directly.</strong>
-                    You communicate with the developer actually building the product.
-                </li>
-            </ul>
-
-        </section>
-
-
-        <!-- TECH STACK -->
-        <section class="card" id="tech-stack">
-
-            <h2>Tech Stack</h2>
-
-            <p class="section-subtitle">
-                Technologies I use across native iOS, cross-platform mobile,
-                backend integrations, connected devices, and real-time products.
-            </p>
-
-            <div class="badge-grid">
-
-                <img
-                    src="https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white"
-                    alt="Swift"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white"
-                    alt="SwiftUI"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/UIKit-2396F3?style=for-the-badge&logo=apple&logoColor=white"
-                    alt="UIKit"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
-                    alt="React"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
-                    alt="React Native"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white"
-                    alt="Ionic"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"
-                    alt="TypeScript"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
-                    alt="Python"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/MicroPython-2B2728?style=for-the-badge&logo=python&logoColor=white"
-                    alt="MicroPython"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white"
-                    alt="Bluetooth Low Energy"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E"
-                    alt="Supabase"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white"
-                    alt="DigitalOcean"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white"
-                    alt="Realm"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"
-                    alt="SQLite"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"
-                    alt="Firebase"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white"
-                    alt="Capacitor"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white"
-                    alt="FFmpeg"
-                    loading="lazy"
-                >
-
-                <img
-                    src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white"
-                    alt="WebRTC"
-                    loading="lazy"
-                >
-
+          <article class="expertise-card">
+            <span class="expertise-number">04</span>
+            <h3>Web Technologies</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-web">HTML5</span>
+              <span class="tech-badge tech-web">CSS3</span>
+              <span class="tech-badge tech-web">Bootstrap</span>
+              <span class="tech-badge tech-web">JavaScript</span>
             </div>
+          </article>
 
-        </section>
+          <article class="expertise-card">
+            <span class="expertise-number">05</span>
+            <h3>Backend & Data</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-backend">Firebase</span>
+              <span class="tech-badge tech-backend">PostgreSQL</span>
+              <span class="tech-badge tech-backend">SQL</span>
+              <span class="tech-badge tech-backend">SQLAlchemy</span>
+              <span class="tech-badge tech-backend">REST APIs</span>
+            </div>
+          </article>
 
+          <article class="expertise-card">
+            <span class="expertise-number">06</span>
+            <h3>Cloud & Deployment</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-cloud">Vercel</span>
+              <span class="tech-badge tech-cloud">Render</span>
+              <span class="tech-badge tech-cloud">DigitalOcean</span>
+              <span class="tech-badge tech-cloud">AWS</span>
+              <span class="tech-badge tech-cloud">Heroku</span>
+              <span class="tech-badge tech-cloud">Cloudinary</span>
+              <span class="tech-badge tech-cloud">S3</span>
+            </div>
+          </article>
 
-        <!-- WEB PROJECTS -->
-        <section class="card" id="web-projects">
+          <article class="expertise-card">
+            <span class="expertise-number">07</span>
+            <h3>Connected & Intelligent Experiences</h3>
+            <div class="tech-badges">
+              <span class="tech-badge tech-connected">BLE</span>
+              <span class="tech-badge tech-connected">WebRTC</span>
+              <span class="tech-badge tech-connected">FFmpeg</span>
+              <span class="tech-badge tech-connected">MicroPython</span>
+              <span class="tech-badge tech-ai">Apple Intelligence</span>
+              <span class="tech-badge tech-ai">Gemini</span>
+            </div>
+          </article>
+        </div>
+      </section>
 
-            <h2>Web App Projects</h2>
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow"><span class="status-dot"></span> Have a product in mind?</p>
+      <h2>Let's build something<br><span>worth putting into the world.</span></h2>
+      <p>Starting with an idea, building an MVP, or improving an existing product? Tell me what you're working on.</p><a
+        class="button button-primary" href="mailto:mail.rogermolas@gmail.com">Start a conversation <span>↗</span></a>
+    </section>
+  </main>
 
-            <p class="section-subtitle">
-                I also build lightweight web products and platforms when a
-                mobile app isn't the only piece of the solution.
-            </p>
-
-            <ul>
-
-                <li>
-                    <a
-                        href="https://www.gstandings.com"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <strong>gStandings</strong>
-                    </a>
-                    — sports standings and live scoring platform
-                </li>
-
-                <li>
-                    <a
-                        href="https://www.boracayislandjobs.com"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <strong>Boracay Jobs</strong>
-                    </a>
-                    — local job platform for Boracay businesses
-                </li>
-
-                <li>
-                    <a
-                        href="https://eazipage.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        <strong>EaziPage</strong>
-                    </a>
-                    — no-code tools for creating websites and online stores
-                </li>
-
-            </ul>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="card contact-card" id="contact">
-
-            <p class="eyebrow">
-                Available for Freelance & Contract Work
-            </p>
-
-            <h2>Have a Product in Mind?</h2>
-
-            <p>
-                Whether you're starting with an idea, building an MVP, or need
-                help taking an existing mobile app further, feel free to reach out.
-            </p>
-
-            <p>
-                Tell me what you're building, what stage you're at, and what you
-                need help with.
-            </p>
-
-            <a
-                href="mailto:mail.rogermolas@gmail.com"
-                class="contact-button"
-            >
-                Start a Conversation
-            </a>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <p>
-            © Roger Molas
-        </p>
-
-        <p>
-            Senior iOS Developer · Swift · SwiftUI · UIKit · Full-Stack Developer
-        </p>
-
-        <p>
-            <a
-                href="http://creativecommons.org/licenses/by-sa/4.0/"
-                rel="license"
-            >
-                CC BY-SA 4.0
-            </a>
-        </p>
-
-    </footer>
-
+  <footer class="site-footer section-wrap"><a class="brand" href="#top"><span
+        class="brand-mark">R</span><span>roger<span class="brand-muted">molas</span><i>.</i></span></a>
+    <p>Senior iOS Developer · Full-Stack Developer</p>
+    <div class="footer-links"><a href="https://github.com/rogermolas" target="_blank" rel="noopener">GitHub</a><a
+        href="https://www.linkedin.com/in/rogermolas/" target="_blank" rel="noopener">LinkedIn</a><a
+        href="mailto:mail.rogermolas@gmail.com">Email</a></div><small>© <span id="year"></span> Roger Molas. All rights
+      reserved.</small>
+  </footer>
+  <script>
+    const state = { category: 'all', platform: 'all', query: '' };
+    const cards = [...document.querySelectorAll('.project-card')];
+    const count = document.getElementById('project-count');
+    const empty = document.getElementById('empty-state');
+    const search = document.getElementById('project-search');
+    function renderProjects() {
+      let visible = 0;
+      cards.forEach(card => {
+        const matchesCategory = state.category === 'all' || card.dataset.category === state.category;
+        const matchesPlatform = state.platform === 'all' || card.dataset.platform === state.platform;
+        const searchable = `${card.dataset.search} ${card.innerText}`.toLowerCase();
+        const matchesQuery = searchable.includes(state.query);
+        const show = matchesCategory && matchesPlatform && matchesQuery;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      count.textContent = `${visible} ${visible === 1 ? 'project' : 'projects'}`;
+      empty.hidden = visible !== 0;
+    }
+    document.querySelectorAll('.filter-chip').forEach(button => {
+      button.addEventListener('click', () => {
+        const type = button.dataset.filter;
+        state[type] = button.dataset.value;
+        document.querySelectorAll(`.filter-chip[data-filter="${type}"]`).forEach(item => item.classList.toggle('active', item === button));
+        renderProjects();
+      });
+    });
+    search.addEventListener('input', event => { state.query = event.target.value.trim().toLowerCase(); renderProjects(); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderProjects();
+  </script>
 </body>
+
 </html>
