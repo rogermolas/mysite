@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -276,8 +277,20 @@
               Mobile apps
             </button>
 
+            <button type="button" class="filter-chip" data-filter="category" data-value="SwiftUI">
+              SwiftUI
+            </button>
+
+            <button type="button" class="filter-chip" data-filter="category" data-value="react-native">
+              React Native
+            </button>
+
             <button type="button" class="filter-chip" data-filter="category" data-value="web">
               Web & SaaS
+            </button>
+
+            <button type="button" class="filter-chip" data-filter="category" data-value="next-js">
+              Next.js
             </button>
           </div>
         </div>
@@ -308,7 +321,7 @@
         <!-- PERSONAL PRODUCTS -->
 
         <a class="project-card" href="https://www.rogermolas.com/daycue/index.html" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile,SwiftUI" data-platform="ios"
           data-search="daycue personal product ios mobile application productivity swift swiftui core data apple intelligence independent development">
 
           <div class="project-media project-app-icon">
@@ -334,7 +347,7 @@
         </a>
 
         <a class="project-card" href="https://www.rogermolas.com/qrnest/index.html" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile,SwiftUI" data-platform="ios"
           data-search="qrnest personal product qr code utility generator ios mobile application swift swiftui camerakit independent development">
 
           <div class="project-media project-app-icon">
@@ -359,7 +372,7 @@
         </a>
 
         <a class="project-card" href="https://www.rogermolas.com/budnest/index.html" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile,SwiftUI" data-platform="ios"
           data-search="budnest personal product ios mobile application swift swiftui core data independent app development">
 
           <div class="project-media project-app-icon">
@@ -384,7 +397,7 @@
         </a>
 
         <a class="project-card" href="https://www.rogermolas.com/bcnest/index.html" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile,react-native" data-platform="ios"
           data-search="bcnest personal product react native ios mobile application javascript independent development">
 
           <div class="project-media project-app-icon">
@@ -409,7 +422,7 @@
         </a>
 
         <a class="project-card" href="https://itunes.apple.com/ph/app/takbo/id1348697598" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile, react-native" data-platform="ios"
           data-search="takbo personal running fitness application ios mobile app react native mapkit core location fitness tracking">
 
           <div class="project-media project-app-icon">
@@ -435,7 +448,7 @@
         </a>
 
         <a class="project-card" href="https://apps.apple.com/us/app/trainari/id1390360081" target="_blank"
-          rel="noopener noreferrer" data-category="mobile" data-platform="ios"
+          rel="noopener noreferrer" data-category="mobile,SwiftUI" data-platform="ios"
           data-search="trainari personal fitness workout training application ios mobile swift swiftui core data">
 
           <div class="project-media project-app-icon">
@@ -788,7 +801,7 @@
         </a>
 
         <a class="project-card" href="https://eazipage.com/" target="_blank" rel="noopener noreferrer"
-          data-category="web" data-platform="web"
+          data-category="web,next-js" data-platform="web"
           data-search="eazipage personal product no code website builder online store ecommerce saas business website page builder typescript react nextjs tailwind">
 
           <div class="project-media project-placeholder">
@@ -1023,36 +1036,87 @@
   </footer>
 
   <script>
-    const state = { category: 'all', platform: 'all', query: '' };
-    const cards = [...document.querySelectorAll('.project-card')];
-    const count = document.getElementById('project-count');
-    const empty = document.getElementById('empty-state');
-    const search = document.getElementById('project-search');
+
+    const state = {
+      category: "all",
+      platform: "all",
+      query: "",
+    };
+
+    const cards = [...document.querySelectorAll(".project-card")];
+    const count = document.getElementById("project-count");
+    const empty = document.getElementById("empty-state");
+    const search = document.getElementById("project-search");
+
     function renderProjects() {
       let visible = 0;
-      cards.forEach(card => {
-        const matchesCategory = state.category === 'all' || card.dataset.category === state.category;
-        const matchesPlatform = state.platform === 'all' || card.dataset.platform === state.platform;
-        const searchable = `${card.dataset.search} ${card.innerText}`.toLowerCase();
+
+      cards.forEach((card) => {
+        const categories = (card.dataset.category || "")
+          .split(",")
+          .map((value) => value.trim().toLowerCase());
+
+        const platform = (card.dataset.platform || "").toLowerCase();
+
+        const matchesCategory =
+          state.category === "all" ||
+          categories.includes(state.category.toLowerCase());
+
+        const matchesPlatform =
+          state.platform === "all" ||
+          platform === state.platform.toLowerCase();
+
+        const searchable = `${card.dataset.search || ""} ${card.innerText}`
+          .toLowerCase();
+
         const matchesQuery = searchable.includes(state.query);
+
         const show = matchesCategory && matchesPlatform && matchesQuery;
+
         card.hidden = !show;
+
         if (show) visible++;
       });
-      count.textContent = `${visible} ${visible === 1 ? 'project' : 'projects'}`;
-      empty.hidden = visible !== 0;
+
+      if (count) {
+        count.textContent = `${visible} ${visible === 1 ? "project" : "projects"
+          }`;
+      }
+
+      if (empty) {
+        empty.hidden = visible !== 0;
+      }
     }
-    document.querySelectorAll('.filter-chip').forEach(button => {
-      button.addEventListener('click', () => {
+
+    document.querySelectorAll(".filter-chip").forEach((button) => {
+      button.addEventListener("click", () => {
         const type = button.dataset.filter;
+
         state[type] = button.dataset.value;
-        document.querySelectorAll(`.filter-chip[data-filter="${type}"]`).forEach(item => item.classList.toggle('active', item === button));
+
+        document
+          .querySelectorAll(`.filter-chip[data-filter="${type}"]`)
+          .forEach((item) => {
+            item.classList.toggle("active", item === button);
+          });
+
         renderProjects();
       });
     });
-    search.addEventListener('input', event => { state.query = event.target.value.trim().toLowerCase(); renderProjects(); });
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+    search?.addEventListener("input", (event) => {
+      state.query = event.target.value.trim().toLowerCase();
+      renderProjects();
+    });
+
+    const year = document.getElementById("year");
+
+    if (year) {
+      year.textContent = new Date().getFullYear();
+    }
+
     renderProjects();
+
   </script>
 </body>
 
